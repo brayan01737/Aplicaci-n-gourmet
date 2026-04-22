@@ -41,3 +41,12 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Gradle cache
+/android/.gradle/
+android/.gradle/
+.gradle/
+
+# Build outputs
+/android/app/build/
+android/local.properties
