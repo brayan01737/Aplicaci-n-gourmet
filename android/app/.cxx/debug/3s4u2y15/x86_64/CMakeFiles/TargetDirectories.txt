@@ -1,0 +1,2 @@
+/home/jonatan/Escritorio/gourmetproyecr/gourmet_mobil/android/app/.cxx/debug/3s4u2y15/x86_64/CMakeFiles/edit_cache.dir
+/home/jonatan/Escritorio/gourmetproyecr/gourmet_mobil/android/app/.cxx/debug/3s4u2y15/x86_64/CMakeFiles/rebuild_cache.dir

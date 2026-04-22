@@ -1,0 +1,1 @@
+/home/jonatan/Escritorio/gourmetproyecr/gourmet_mobil/android/app/build/intermediates/cxx/debug/3s4u2y15/obj/arm64-v8a
